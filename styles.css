@@ -1,0 +1,129 @@
+/* GLOBAL */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background: #f8f9fb;
+  }
+  
+  /* HEADER */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #00b39b;
+  }
+ 
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo img {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .logo span {
+    font-weight: bold;
+    color: #00b39b;
+    font-size: 20px;
+  }
+  .nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+  }
+  
+  .nav a:hover {
+    color: #00b39b;
+  }
+  
+  /* HERO */
+  .hero {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .hero h1 {
+    color: #00b39b;
+    font-size: 32px;
+  }
+  
+  .hero p {
+    color: #666;
+    margin-top: 10px;
+  }
+  
+  /* SERVICES */
+  .services {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap; /* responsive */
+  }
+  
+  .card {
+    width: 260px;
+    padding: 25px;
+    border-radius: 12px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  /* Colors */
+  .green { background: #00b39b; }
+  .blue { background: #3d83df; }
+  .dark { background: #1b2734; }
+  
+  /* BUTTON */
+  .card button {
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    background: white;
+    color: #333;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .card button:hover {
+    background: #eee;
+  }
+  
+  /* HOVER EFFECT */
+  .card:hover {
+    transform: translateY(-8px);
+    transition: 0.3s;
+  }
+  
+  /* STATS */
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 50px;
+    background: #eaf7f6;
+  }
+  
+  .stat h3 {
+    color: #00b39b;
+    font-size: 28px;
+  }
+  
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #eee;
+  }
